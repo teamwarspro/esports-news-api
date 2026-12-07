@@ -1,5 +1,5 @@
 # Python 3 — run on your server.
-# TEAMWARS_KEY = your free key from https://teamwars.pro/api/docs
+# TEAMWARS_KEY = your free key from https://teamwars.pro/api/docs/news
 import os
 import requests
 

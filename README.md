@@ -3,7 +3,7 @@
 Free, read-only esports news API from [TEAMWARS](https://teamwars.pro/en), the esports tournament platform.
 Esports tournament recap stories for **Valorant**, **CS2** and more games, as **JSON** or **RSS**, in **28 languages**. Filter by game with `game=valorant` or `game=cs2`.
 
-- Docs: https://teamwars.pro/api/docs
+- Docs: https://teamwars.pro/api/docs/news
 - RSS (no key): `https://teamwars.pro/api/v1/free/rss?lang=en`
 - JSON (free key): `https://teamwars.pro/api/v1/free/news?lang=en`
 
@@ -50,4 +50,4 @@ Discord bots, team and community websites, esports newsletters, news readers.
 - MCP server for AI assistants: https://teamwars.pro/mcp
 
 ## License
-The example code in this repository is MIT licensed. News content and the API itself are provided by TEAMWARS under the terms on https://teamwars.pro/api/docs.
+The example code in this repository is MIT licensed. News content and the API itself are provided by TEAMWARS under the terms on https://teamwars.pro/api/docs/news.

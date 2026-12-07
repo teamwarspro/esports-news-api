@@ -1,5 +1,5 @@
 // Node.js 18+ — run on your server, never in browser code.
-// TEAMWARS_KEY = your free key from https://teamwars.pro/api/docs
+// TEAMWARS_KEY = your free key from https://teamwars.pro/api/docs/news
 const res = await fetch("https://teamwars.pro/api/v1/free/news?lang=en&limit=10", {
   headers: { Authorization: "Bearer " + process.env.TEAMWARS_KEY }
 });
